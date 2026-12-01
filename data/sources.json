@@ -104,6 +104,12 @@
       "url": "https://raw.githubusercontent.com/yaoxipenga/xiaoai-cmd/main/registry.json",
       "name": "yaoxipenga",
       "issue": 47
+    },
+    {
+      "id": "jornihe-songloft-daily-recommendation-main",
+      "url": "https://raw.githubusercontent.com/jornihe/songloft-daily-recommendation/main/registry.json",
+      "name": "jornihe",
+      "issue": 49
     }
   ]
 }

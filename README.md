@@ -7,7 +7,7 @@
 本站会自动把收录的所有插件源汇总成**一个聚合源**，你只需在 Songloft 宿主「管理订阅源」里添加下面这一个地址，即可一次性订阅全部官方与社区插件：
 
 ```
-https://raw.githubusercontent.com/deerwan/songloft-plugin-market/main/registry.json
+https://raw.githubusercontent.com/songloft-plugin/songloft-plugin-market/main/registry.json
 ```
 
 
@@ -37,7 +37,7 @@ https://raw.githubusercontent.com/deerwan/songloft-plugin-market/main/registry.j
 
 3. 提交时请勾选确认项：已制作个人插件源仓库、源可公开访问且能正常解析、插件不含恶意代码。
 
-提交入口：点击站内「提交插件源」按钮，或在仓库 [Issues](https://github.com/deerwan/songloft-plugin-market/issues) 中选择「提交插件源」模板。维护者审核通过（打 `approved` 标签）后，CI 会自动收录你的源并合并。
+提交入口：点击站内「提交插件源」按钮，或在仓库 [Issues](https://github.com/songloft-plugin/songloft-plugin-market/issues) 中选择「提交插件源」模板。维护者审核通过（打 `approved` 标签）后，CI 会自动收录你的源并合并。
 
 ## 鸣谢
 

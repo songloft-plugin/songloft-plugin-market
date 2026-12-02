@@ -72,7 +72,7 @@ for (const entry of sources) {
 const aggregated = {
   name: 'Songloft 社区聚合源',
   description: '由 songloft-plugin-market 自动生成，聚合官方与社区收录的全部插件源。',
-  homepage: 'https://github.com/deerwan/songloft-plugin-market',
+  homepage: 'https://github.com/songloft-plugin/songloft-plugin-market',
   includes,
   plugins,
 }

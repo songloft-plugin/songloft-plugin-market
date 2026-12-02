@@ -7,7 +7,7 @@
 
 /** 评论与 Issues 所指向的 GitHub 仓库，格式 `owner/repo`。 */
 export const GITHUB_REPO =
-  import.meta.env.VITE_GISCUS_REPO ?? 'deerwan/songloft-plugin-market'
+  import.meta.env.VITE_GISCUS_REPO ?? 'songloft-plugin/songloft-plugin-market'
 
 /** 仓库主页地址。 */
 export const GITHUB_REPO_URL = `https://github.com/${GITHUB_REPO}`

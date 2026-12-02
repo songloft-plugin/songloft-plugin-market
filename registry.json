@@ -1,7 +1,7 @@
 {
   "name": "Songloft 社区聚合源",
   "description": "由 songloft-plugin-market 自动生成，聚合官方与社区收录的全部插件源。",
-  "homepage": "https://github.com/deerwan/songloft-plugin-market",
+  "homepage": "https://github.com/songloft-plugin/songloft-plugin-market",
   "includes": [
     "https://raw.githubusercontent.com/songloft-org/songloft-plugin-registry/main/registry.json",
     "https://raw.githubusercontent.com/deerwan/songloft-plugin-registry/main/registry.json",
@@ -20,7 +20,8 @@
     "https://raw.githubusercontent.com/viazure/songloft-plugin-lastfm/main/registry.json",
     "https://raw.githubusercontent.com/jerryrat/BBC-LEARNING/main/registry.json",
     "https://raw.githubusercontent.com/yaoxipenga/xiaoai-cmd/main/registry.json",
-    "https://raw.githubusercontent.com/jornihe/songloft-daily-recommendation/main/registry.json"
+    "https://raw.githubusercontent.com/jornihe/songloft-daily-recommendation/main/registry.json",
+    "https://raw.githubusercontent.com/songloft-plugin/songloft-plugin-registry/main/registry.json"
   ],
   "plugins": [
     "https://raw.githubusercontent.com/moonbai/songloft-plugin-news/main/news-plugin/plugin.json"

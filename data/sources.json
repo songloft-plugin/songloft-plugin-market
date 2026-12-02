@@ -110,6 +110,12 @@
       "url": "https://raw.githubusercontent.com/jornihe/songloft-daily-recommendation/main/registry.json",
       "name": "jornihe",
       "issue": 49
+    },
+    {
+      "id": "songloft-plugin-songloft-plugin-registry-main",
+      "url": "https://raw.githubusercontent.com/songloft-plugin/songloft-plugin-registry/main/registry.json",
+      "name": "Songloft 插件源",
+      "official": true
     }
   ]
 }

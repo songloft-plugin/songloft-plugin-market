@@ -116,6 +116,12 @@
       "url": "https://raw.githubusercontent.com/songloft-plugin/songloft-plugin-registry/main/registry.json",
       "name": "Songloft 插件源",
       "official": true
+    },
+    {
+      "id": "wells1013-play-autosave-main",
+      "url": "https://raw.githubusercontent.com/wells1013/play-autosave/main/registry.json",
+      "name": "wells1013",
+      "issue": 51
     }
   ]
 }

@@ -21,7 +21,8 @@
     "https://raw.githubusercontent.com/jerryrat/BBC-LEARNING/main/registry.json",
     "https://raw.githubusercontent.com/yaoxipenga/xiaoai-cmd/main/registry.json",
     "https://raw.githubusercontent.com/jornihe/songloft-daily-recommendation/main/registry.json",
-    "https://raw.githubusercontent.com/songloft-plugin/songloft-plugin-registry/main/registry.json"
+    "https://raw.githubusercontent.com/songloft-plugin/songloft-plugin-registry/main/registry.json",
+    "https://raw.githubusercontent.com/wells1013/play-autosave/main/registry.json"
   ],
   "plugins": [
     "https://raw.githubusercontent.com/moonbai/songloft-plugin-news/main/news-plugin/plugin.json"

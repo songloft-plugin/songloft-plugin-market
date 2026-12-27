@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-26T05:02:27.929Z",
-  "count": 56,
-  "openCount": 51,
+  "generatedAt": "2026-12-27T04:52:37.893Z",
+  "count": 57,
+  "openCount": 52,
   "closedCount": 5,
   "sources": [
     {
@@ -143,6 +143,13 @@
       "official": true,
       "url": "https://raw.githubusercontent.com/songloft-plugin/songloft-plugin-registry/main/registry.json",
       "count": 3
+    },
+    {
+      "id": "wells1013-play-autosave-main",
+      "name": "wells1013",
+      "official": false,
+      "url": "https://raw.githubusercontent.com/wells1013/play-autosave/main/registry.json",
+      "count": 1
     }
   ],
   "warnings": [],
@@ -272,6 +279,36 @@
       "featured": false
     },
     {
+      "entryPath": "go-music-dl",
+      "name": "GoMusicDL",
+      "version": "2026.12.17",
+      "description": "通过本地或远程 go-music-dl 实例聚合搜索网易云、QQ、酷狗、酷我、咪咕、Bilibili 等音源，支持试听、歌词与导入本地库。",
+      "author": "Songloft Team",
+      "permissions": [
+        "storage",
+        "songs.read",
+        "songs.write",
+        "playlists.write",
+        "inter-plugin",
+        "net"
+      ],
+      "minHostVersion": "2.7.0",
+      "homepage": "https://github.com/songloft-org/songloft-plugin-go-music-dl",
+      "pluginJsonUrl": "https://raw.githubusercontent.com/songloft-org/songloft-plugin-go-music-dl/main/plugin.json",
+      "downloadUrl": "https://github.com/songloft-org/songloft-plugin-go-music-dl/releases/download/v2026.12.17/go-music-dl.jsplugin.zip",
+      "updateUrl": "https://raw.githubusercontent.com/songloft-org/songloft-plugin-go-music-dl/main/plugin.json",
+      "source": "open",
+      "origin": "deerwan",
+      "repo": "https://github.com/songloft-org/songloft-plugin-go-music-dl",
+      "stars": 19,
+      "updatedAt": "2026-12-17T10:54:49Z",
+      "license": "Apache-2.0",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/288701258?v=4",
+      "logo": "icons/go-music-dl.svg",
+      "tags": [],
+      "featured": false
+    },
+    {
       "entryPath": "bili",
       "name": "哔哩音乐",
       "version": "2026.11.18.1",
@@ -297,36 +334,6 @@
       "license": null,
       "avatarUrl": "https://avatars.githubusercontent.com/u/1185757?v=4",
       "logo": "icons/bili.svg",
-      "tags": [],
-      "featured": false
-    },
-    {
-      "entryPath": "go-music-dl",
-      "name": "GoMusicDL",
-      "version": "2026.12.17",
-      "description": "通过本地或远程 go-music-dl 实例聚合搜索网易云、QQ、酷狗、酷我、咪咕、Bilibili 等音源，支持试听、歌词与导入本地库。",
-      "author": "Songloft Team",
-      "permissions": [
-        "storage",
-        "songs.read",
-        "songs.write",
-        "playlists.write",
-        "inter-plugin",
-        "net"
-      ],
-      "minHostVersion": "2.7.0",
-      "homepage": "https://github.com/songloft-org/songloft-plugin-go-music-dl",
-      "pluginJsonUrl": "https://raw.githubusercontent.com/songloft-org/songloft-plugin-go-music-dl/main/plugin.json",
-      "downloadUrl": "https://github.com/songloft-org/songloft-plugin-go-music-dl/releases/download/v2026.12.17/go-music-dl.jsplugin.zip",
-      "updateUrl": "https://raw.githubusercontent.com/songloft-org/songloft-plugin-go-music-dl/main/plugin.json",
-      "source": "open",
-      "origin": "deerwan",
-      "repo": "https://github.com/songloft-org/songloft-plugin-go-music-dl",
-      "stars": 18,
-      "updatedAt": "2026-12-17T10:54:49Z",
-      "license": "Apache-2.0",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/288701258?v=4",
-      "logo": "icons/go-music-dl.svg",
       "tags": [],
       "featured": false
     },
@@ -742,6 +749,36 @@
       "featured": false
     },
     {
+      "entryPath": "go-music-js",
+      "name": "Go Music JS",
+      "version": "0.19.0",
+      "description": "Go Music JS 是 go-music-dl 项目的 JS 插件版，面向 Songloft 插件系统使用。",
+      "author": "fanliu-yi",
+      "permissions": [
+        "storage",
+        "persistent-storage",
+        "songs.read",
+        "songs.write",
+        "playlists.read",
+        "playlists.write"
+      ],
+      "minHostVersion": "2.6.0",
+      "homepage": "https://github.com/fanliu-yi/go-music-js",
+      "pluginJsonUrl": "https://raw.githubusercontent.com/fanliu-yi/go-music-js/main/plugin.json",
+      "downloadUrl": "https://github.com/fanliu-yi/go-music-js/releases/download/v0.19/go-music-js-0.19.jsplugin.zip",
+      "updateUrl": "https://raw.githubusercontent.com/fanliu-yi/go-music-js/main/plugin.json",
+      "source": "closed",
+      "origin": "fanliu-yi",
+      "repo": "https://github.com/fanliu-yi/go-music-js",
+      "stars": 3,
+      "updatedAt": "2026-12-26T06:49:35Z",
+      "license": null,
+      "avatarUrl": "https://avatars.githubusercontent.com/u/226945675?v=4",
+      "logo": "icons/go-music-js.png",
+      "tags": [],
+      "featured": false
+    },
+    {
       "entryPath": "bbc-learning-english",
       "name": "BBC Learning English",
       "version": "2026.11.20.6",
@@ -792,36 +829,6 @@
       "license": "Apache-2.0",
       "avatarUrl": "https://avatars.githubusercontent.com/u/252813171?v=4",
       "logo": "icons/lyrics-cover-helper.svg",
-      "tags": [],
-      "featured": false
-    },
-    {
-      "entryPath": "go-music-js",
-      "name": "Go Music JS",
-      "version": "0.19.0",
-      "description": "Go Music JS 是 go-music-dl 项目的 JS 插件版，面向 Songloft 插件系统使用。",
-      "author": "fanliu-yi",
-      "permissions": [
-        "storage",
-        "persistent-storage",
-        "songs.read",
-        "songs.write",
-        "playlists.read",
-        "playlists.write"
-      ],
-      "minHostVersion": "2.6.0",
-      "homepage": "https://github.com/fanliu-yi/go-music-js",
-      "pluginJsonUrl": "https://raw.githubusercontent.com/fanliu-yi/go-music-js/main/plugin.json",
-      "downloadUrl": "https://github.com/fanliu-yi/go-music-js/releases/download/v0.19/go-music-js-0.19.jsplugin.zip",
-      "updateUrl": "https://raw.githubusercontent.com/fanliu-yi/go-music-js/main/plugin.json",
-      "source": "closed",
-      "origin": "fanliu-yi",
-      "repo": "https://github.com/fanliu-yi/go-music-js",
-      "stars": 3,
-      "updatedAt": "2026-10-13T14:23:01Z",
-      "license": null,
-      "avatarUrl": "https://avatars.githubusercontent.com/u/226945675?v=4",
-      "logo": "icons/go-music-js.png",
       "tags": [],
       "featured": false
     },
@@ -1258,6 +1265,32 @@
       "license": "Apache-2.0",
       "avatarUrl": "https://avatars.githubusercontent.com/u/16120435?v=4",
       "logo": "icons/audio-fx.svg",
+      "tags": [],
+      "featured": false
+    },
+    {
+      "entryPath": "play-autosave",
+      "name": "播放自动入库",
+      "version": "1.0.3",
+      "description": "播放过的插件来源网络歌曲在缓存完成后自动下载进本地音乐库，附下载历史与失败原因",
+      "author": "wells",
+      "permissions": [
+        "storage",
+        "songs.write"
+      ],
+      "minHostVersion": "2.9.0",
+      "homepage": null,
+      "pluginJsonUrl": "https://raw.githubusercontent.com/wells1013/play-autosave/main/plugin.json",
+      "downloadUrl": "https://github.com/wells1013/play-autosave/releases/latest/download/play-autosave.jsplugin.zip",
+      "updateUrl": "https://raw.githubusercontent.com/wells1013/play-autosave/main/plugin.json",
+      "source": "open",
+      "origin": "wells1013-play-autosave-main",
+      "repo": "https://github.com/wells1013/play-autosave",
+      "stars": 1,
+      "updatedAt": "2026-12-25T09:13:43Z",
+      "license": "MIT",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/5172252?v=4",
+      "logo": "icons/play-autosave.svg",
       "tags": [],
       "featured": false
     },
